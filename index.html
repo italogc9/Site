@@ -1,173 +1,347 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="light">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfólio acadêmico de Ítalo Abreu: projetos de desenvolvimento web, estudos e interfaces acessíveis.">
-  <meta name="theme-color" content="#12305c">
-  <title>Ítalo Abreu | Portfólio de Desenvolvimento Web</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
-  <header class="site-header">
-    <div class="container nav-shell">
-      <a class="brand" href="index.html" aria-label="Ítalo Abreu, início">
-        <span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span>
-        <span>ítalo<span class="brand-dot">.</span><small>desenvolvimento web</small></span>
-      </a>
-      <nav class="primary-nav" aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#destaques">Destaques</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <div class="header-actions">
-        <a class="text-link" href="#acessibilidade" aria-label="Ir às configurações de acessibilidade">Acessibilidade</a>
-        <a class="button button-small button-outline" href="login.html">Entrar <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-  </header>
-
-  <main id="conteudo">
-    <section id="sobre" class="hero section-wrap" aria-labelledby="hero-title">
-      <div class="container hero-layout">
-        <div class="hero-content">
-          <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PORTFÓLIO ACADÊMICO · 2026</div>
-          <h1 id="hero-title">Ideias que saem do papel e viram <span class="accent-word">interfaces.</span></h1>
-          <p class="hero-lead">Olá! Sou estudante de Ciência da Computação e este espaço reúne minha evolução em HTML, CSS, JavaScript e projetos de faculdade.</p>
-          <div class="hero-buttons">
-            <a class="button button-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="#processo">Como este site foi feito</a>
-          </div>
-          <div class="hero-highlights" aria-label="Resumo do portfólio">
-            <div><strong>04</strong><span>projetos em foco</span></div>
-            <div><strong>04</strong><span>etapas documentadas</span></div>
-            <div><strong>WCAG</strong><span>acessibilidade em foco</span></div>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="visual-caption"><span class="visual-indicator" aria-hidden="true"></span> DA IDEIA À INTERFACE</div>
-          <img class="hero-illustration" src="assets/workspace.svg" width="690" height="540" alt="Ilustração de uma interface com painel de projetos, gráficos e componentes organizados em cartões">
-          <div class="floating-note"><span class="floating-note-icon" aria-hidden="true">✓</span> Layout responsivo <span class="note-dot" aria-hidden="true">•</span> Sem bibliotecas externas</div>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio acadêmico de Ítalo Abreu: projetos de desenvolvimento web, estudos e interfaces acessíveis.">
+    <meta name="theme-color" content="#12305c">
+    <title>Ítalo Abreu | Portfólio de Desenvolvimento Web</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="index.html" aria-label="Ítalo Abreu, início">
+          <span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span>
+          <span>ítalo<span class="brand-dot">.</span><small>desenvolvimento web</small></span>
+        </a>
+        <nav class="primary-nav" aria-label="Navegação principal">
+          <a href="#sobre">Sobre</a>
+          <a href="#destaques">Destaques</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <div class="header-actions">
+          <a class="text-link" href="#acessibilidade" aria-label="Ir às configurações de acessibilidade">Acessibilidade</a>
+          <a class="button button-small button-outline" href="login.html">Entrar <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-    </section>
-
-    <section class="section-wrap about-strip" aria-labelledby="valores-title">
-      <div class="container">
-        <div class="section-heading compact-heading"><div><span class="section-kicker">PRINCÍPIOS</span><h2 id="valores-title">O que orienta cada projeto</h2></div><p>Aprender criando, testar o que funciona e deixar as interfaces fáceis de usar.</p></div>
-        <div class="principles-grid">
-          <article class="principle"><span class="principle-icon" aria-hidden="true">⌘</span><div><h3>Organização</h3><p>Estrutura clara em HTML semântico e seções fáceis de encontrar.</p></div></article>
-          <article class="principle"><span class="principle-icon" aria-hidden="true">◈</span><div><h3>Consistência</h3><p>Cores, tipografia e componentes que seguem um mesmo padrão.</p></div></article>
-          <article class="principle"><span class="principle-icon" aria-hidden="true">◎</span><div><h3>Acessibilidade</h3><p>Contraste, teclado, textos alternativos e preferências visuais.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="destaques" class="section-wrap featured-section" aria-labelledby="destaques-title">
-      <div class="container">
-        <div class="section-heading"><div><span class="section-kicker">PROJETOS EM DESTAQUE</span><h2 id="destaques-title">Uma jornada em construção</h2></div><p>O carrossel apresenta trabalhos acadêmicos e estudos de interface. Use os botões para trocar o destaque.</p></div>
-        <div class="carousel-frame" role="region" aria-roledescription="carrossel" aria-label="Projetos em destaque">
-          <div class="carousel-track" id="carouselTrack" aria-live="off">
-            <article class="slide" id="slide-1" aria-label="Slide 1 de 3">
-              <div class="slide-info"><span class="chip chip-light">01 / PROJETO ACADÊMICO</span><h3>Meu Study Hub TI</h3><p>Um espaço para reunir estudos, aprendizados e conteúdos sobre tecnologia. Um dos primeiros passos na publicação de um projeto web.</p><a class="button button-light" href="https://github.com/italogc9/Meu_study_hub_TI" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a></div>
-              <img src="assets/studyhub.svg" width="650" height="400" alt="Ilustração de uma página de estudos com agenda, anotações e blocos de conteúdo">
-            </article>
-            <article class="slide" id="slide-2" aria-label="Slide 2 de 3" hidden>
-              <div class="slide-info"><span class="chip chip-light">02 / ORGANIZAÇÃO</span><h3>TaskTracker</h3><p>Projeto acadêmico de gerenciamento de tarefas, útil para praticar organização, documentação e execução da aplicação.</p><a class="button button-light" href="https://github.com/italogc9/tasktracker-projeto" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a></div>
-              <img src="assets/tasktracker.svg" width="650" height="400" alt="Ilustração de quadro de tarefas com colunas de andamento e cartões">
-            </article>
-            <article class="slide" id="slide-3" aria-label="Slide 3 de 3" hidden>
-              <div class="slide-info"><span class="chip chip-light">03 / EVOLUÇÃO DO DESIGN</span><h3>Portfólio acessível</h3><p>A evolução deste próprio site, com pesquisa de projetos, formulário, modo escuro, melhor contraste e adaptação ao celular.</p><a class="button button-light" href="#acessibilidade">Explorar recursos <span aria-hidden="true">↗</span></a></div>
-              <img src="assets/interface.svg" width="650" height="400" alt="Ilustração de componentes visuais de um site com dois temas de cores e elementos de acessibilidade">
-            </article>
-          </div>
-          <div class="carousel-controls">
-            <div class="carousel-pagination" aria-label="Selecionar destaque">
-              <button class="carousel-dot is-active" type="button" data-slide="0" aria-label="Mostrar destaque 1" aria-current="true"></button>
-              <button class="carousel-dot" type="button" data-slide="1" aria-label="Mostrar destaque 2"></button>
-              <button class="carousel-dot" type="button" data-slide="2" aria-label="Mostrar destaque 3"></button>
+    </header>
+    <main id="conteudo" tabindex="-1">
+      <section id="sobre" class="hero section-wrap" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div class="hero-content">
+            <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PORTFÓLIO ACADÊMICO · 2026</div>
+            <h1 id="hero-title">Ideias que saem do papel e viram <span class="accent-word">interfaces.</span>
+            </h1>
+            <p class="hero-lead">Olá! Sou estudante de Ciência da Computação e este espaço reúne minha evolução em HTML, CSS, JavaScript e projetos de faculdade.</p>
+            <div class="hero-buttons">
+              <a class="button button-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
+              <a class="button button-secondary" href="#processo">Como este site foi feito</a>
             </div>
-            <div class="carousel-arrows"><button class="icon-button" type="button" id="prevSlide" aria-label="Destaque anterior">←</button><button class="icon-button" type="button" id="nextSlide" aria-label="Próximo destaque">→</button></div>
+            <div class="hero-highlights" aria-label="Resumo do portfólio">
+              <div><strong>04</strong><span>projetos em foco</span>
+              </div>
+              <div><strong>04</strong><span>etapas documentadas</span>
+              </div>
+              <div><strong>WCAG</strong><span>acessibilidade em foco</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-caption"><span class="visual-indicator" aria-hidden="true"></span> DA IDEIA À INTERFACE</div>
+            <img class="hero-illustration" src="assets/workspace.svg" width="690" height="540" alt="Ilustração de uma interface com painel de projetos, gráficos e componentes organizados em cartões">
+            <div class="floating-note"><span class="floating-note-icon" aria-hidden="true">✓</span> Layout responsivo <span class="note-dot" aria-hidden="true">•</span> Sem bibliotecas externas</div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section id="projetos" class="section-wrap projects-section" aria-labelledby="projetos-title">
-      <div class="container">
-        <div class="section-heading"><div><span class="section-kicker">PORTFÓLIO</span><h2 id="projetos-title">Explore por tema ou pesquise</h2></div><p>Os filtros e a pesquisa funcionam em conjunto e atualizam os cartões sem recarregar a página.</p></div>
-        <div class="filter-toolbar">
-          <div class="tabs" role="tablist" aria-label="Categorias de projetos">
-            <button id="tab-todos" class="tab is-active" role="tab" aria-selected="true" aria-controls="painel-projetos" tabindex="0" data-category="todos">Todos</button>
-            <button id="tab-academicos" class="tab" role="tab" aria-selected="false" aria-controls="painel-projetos" tabindex="-1" data-category="academicos">Acadêmicos</button>
-            <button id="tab-interfaces" class="tab" role="tab" aria-selected="false" aria-controls="painel-projetos" tabindex="-1" data-category="interfaces">Interfaces</button>
+      </section>
+      <section class="section-wrap about-strip" aria-labelledby="valores-title">
+        <div class="container">
+          <div class="section-heading compact-heading">
+            <div><span class="section-kicker">PRINCÍPIOS</span>
+              <h2 id="valores-title">O que orienta cada projeto</h2>
+            </div>
+            <p>Aprender criando, testar o que funciona e deixar as interfaces fáceis de usar.</p>
           </div>
-          <div class="search-wrap"><label for="projectSearch">Pesquisar projeto</label><div class="search-input-wrap"><span aria-hidden="true">⌕</span><input id="projectSearch" type="search" placeholder="Ex.: HTML, tarefas, acessibilidade" autocomplete="off"></div></div>
-        </div>
-        <div id="painel-projetos" role="tabpanel" aria-labelledby="tab-todos" tabindex="0">
-          <p class="result-count" id="projectCount" role="status" aria-live="polite">4 projetos encontrados.</p>
-          <div class="projects-grid" id="projectsGrid">
-            <article class="project-card" data-category="academicos" data-search="study hub tecnologia estudo ia portfolio github portfoliohub">
-              <img src="assets/studyhub.svg" width="650" height="400" loading="lazy" alt="Prévia ilustrativa do projeto Study Hub com cartões de anotações">
-              <div class="project-card-body"><div class="card-topline"><span class="card-tag">Acadêmico</span><span class="card-index">01</span></div><h3>Meu Study Hub TI</h3><p>Página para organizar conteúdos e explorar recursos digitais no contexto dos estudos.</p><div class="tech-stack"><span>HTML</span><span>CSS</span><span>GitHub Pages</span></div><a class="card-link" href="https://italogc9.github.io/Meu_study_hub_TI/" target="_blank" rel="noopener noreferrer">Abrir projeto <span aria-hidden="true">↗</span></a></div>
+          <div class="principles-grid">
+            <article class="principle"><span class="principle-icon" aria-hidden="true">⌘</span>
+              <div>
+                <h3>Organização</h3>
+                <p>Estrutura clara em HTML semântico e seções fáceis de encontrar.</p>
+              </div>
             </article>
-            <article class="project-card" data-category="academicos" data-search="tasktracker tarefas organizacao docker github terminal app">
-              <img src="assets/tasktracker.svg" width="650" height="400" loading="lazy" alt="Prévia ilustrativa do TaskTracker representando tarefas organizadas">
-              <div class="project-card-body"><div class="card-topline"><span class="card-tag">Acadêmico</span><span class="card-index">02</span></div><h3>TaskTracker</h3><p>Aplicação de estudo para acompanhar tarefas e exercitar boas práticas de documentação.</p><div class="tech-stack"><span>Aplicação</span><span>Docker</span><span>README</span></div><a class="card-link" href="https://github.com/italogc9/tasktracker-projeto" target="_blank" rel="noopener noreferrer">Ver código <span aria-hidden="true">↗</span></a></div>
+            <article class="principle"><span class="principle-icon" aria-hidden="true">◈</span>
+              <div>
+                <h3>Consistência</h3>
+                <p>Cores, tipografia e componentes que seguem um mesmo padrão.</p>
+              </div>
             </article>
-            <article class="project-card" data-category="interfaces" data-search="html css javascript interface responsivo portfolio design componentes">
-              <img src="assets/interface.svg" width="650" height="400" loading="lazy" alt="Prévia ilustrativa de interface com componentes e paleta de cores">
-              <div class="project-card-body"><div class="card-topline"><span class="card-tag">Interface</span><span class="card-index">03</span></div><h3>Portfólio interativo</h3><p>Reconstrução progressiva deste site com navegação, pesquisa, modos visuais e carrossel.</p><div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="card-link" href="#processo">Ver processo <span aria-hidden="true">↗</span></a></div>
-            </article>
-            <article class="project-card" data-category="interfaces" data-search="acessibilidade wcag contraste modo escuro fontes grandes teclado ui ux">
-              <img src="assets/accessibility.svg" width="650" height="400" loading="lazy" alt="Prévia ilustrativa de controles de contraste, tamanho de fonte e tema claro e escuro">
-              <div class="project-card-body"><div class="card-topline"><span class="card-tag">Interface</span><span class="card-index">04</span></div><h3>Laboratório de acessibilidade</h3><p>Área de demonstração de contraste, preferências visuais e leitura mais confortável.</p><div class="tech-stack"><span>WCAG 2.2</span><span>UX</span><span>A11y</span></div><a class="card-link" href="#acessibilidade">Testar recursos <span aria-hidden="true">↗</span></a></div>
+            <article class="principle"><span class="principle-icon" aria-hidden="true">◎</span>
+              <div>
+                <h3>Acessibilidade</h3>
+                <p>Contraste, teclado, textos alternativos e preferências visuais.</p>
+              </div>
             </article>
           </div>
-          <div class="empty-state" id="emptyProjects" hidden><strong>Nenhum projeto encontrado.</strong><p>Experimente outro termo ou volte à categoria “Todos”.</p><button class="button button-secondary" type="button" id="clearFilters">Limpar filtros</button></div>
         </div>
-      </div>
-    </section>
-
-    <section id="processo" class="section-wrap process-section" aria-labelledby="process-title">
-      <div class="container process-layout">
-        <div class="process-intro"><span class="section-kicker">PROCESSO DE CONSTRUÇÃO</span><h2 id="process-title">Da primeira linha ao projeto final</h2><p>Este portfólio nasceu como uma página simples com cabeçalho, texto e cartões. A versão atual preserva essa estrutura e acrescenta interatividade e acessibilidade.</p><a class="inline-action" href="#contato">Enviar uma sugestão <span aria-hidden="true">↗</span></a></div>
-        <ol class="timeline">
-          <li><span class="timeline-no">01</span><div><h3>Base semântica</h3><p>Estrutura com <code>header</code>, <code>main</code>, <code>section</code>, <code>article</code> e <code>footer</code>.</p></div></li>
-          <li><span class="timeline-no">02</span><div><h3>Identidade visual</h3><p>Paleta azul, superfícies claras, tipografia legível e cartões consistentes.</p></div></li>
-          <li><span class="timeline-no">03</span><div><h3>Interações com JavaScript</h3><p>Pesquisa, filtros, carrossel e validação demonstrativa de formulários.</p></div></li>
-          <li><span class="timeline-no">04</span><div><h3>Inclusão e responsividade</h3><p>Modo escuro, ajuste de fontes, alto contraste, navegação por teclado e layout móvel.</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="acessibilidade" class="section-wrap accessibility-section" aria-labelledby="accessibility-title">
-      <div class="container accessibility-layout">
-        <div class="accessibility-copy"><span class="section-kicker">PERSONALIZAÇÃO</span><h2 id="accessibility-title">Uma interface que se adapta a você</h2><p>Experimente diferentes modos de leitura. As preferências ficam salvas somente neste navegador, neste dispositivo.</p><p class="accessibility-note">Os recursos ajudam a melhorar a experiência, mas não substituem uma auditoria completa de acessibilidade.</p></div>
-        <div class="accessibility-panel" aria-label="Configurações visuais">
-          <div class="setting-row"><div><strong>Tema da página</strong><small>Alterne entre claro e escuro</small></div><div class="segmented-buttons" aria-label="Tema de cores"><button type="button" id="themeLight" aria-pressed="true">☼ Claro</button><button type="button" id="themeDark" aria-pressed="false">☾ Escuro</button></div></div>
-          <div class="setting-row"><div><strong>Tamanho da fonte</strong><small>Amplie ou reduza o texto</small></div><div class="font-controls"><button type="button" id="fontDecrease" aria-label="Diminuir tamanho do texto">A−</button><output id="fontSizeOutput" aria-live="polite">100%</output><button type="button" id="fontIncrease" aria-label="Aumentar tamanho do texto">A+</button></div></div>
-          <div class="setting-row"><div><strong>Contraste reforçado</strong><small>Bordas e destaques mais definidos</small></div><button class="toggle-button" type="button" id="contrastToggle" aria-pressed="false">Desativado</button></div>
-          <button class="restore-button" type="button" id="resetPreferences">Restaurar preferências padrão ↺</button>
+      </section>
+      <section id="destaques" class="section-wrap featured-section" aria-labelledby="destaques-title">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="section-kicker">PROJETOS EM DESTAQUE</span>
+              <h2 id="destaques-title">Uma jornada em construção</h2>
+            </div>
+            <p>O carrossel apresenta trabalhos acadêmicos e estudos de interface. Use os botões para trocar o destaque.</p>
+          </div>
+          <div class="carousel-frame" role="region" aria-roledescription="carrossel" aria-label="Projetos em destaque">
+            <div class="carousel-track" id="carouselTrack" aria-live="polite" aria-atomic="false">
+              <article class="slide" id="slide-1" aria-label="Slide 1 de 3">
+                <div class="slide-info"><span class="chip chip-light">01 / PROJETO ACADÊMICO</span>
+                  <h3>Meu Study Hub TI</h3>
+                  <p>Um espaço para reunir estudos, aprendizados e conteúdos sobre tecnologia. Um dos primeiros passos na publicação de um projeto web.</p>
+                  <a class="button button-light" href="https://github.com/italogc9/Meu_study_hub_TI" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+                </div>
+                <img src="assets/studyhub.svg" width="650" height="400" alt="Ilustração de uma página de estudos com agenda, anotações e blocos de conteúdo">
+              </article>
+              <article class="slide" id="slide-2" aria-label="Slide 2 de 3" hidden>
+                <div class="slide-info"><span class="chip chip-light">02 / ORGANIZAÇÃO</span>
+                  <h3>TaskTracker</h3>
+                  <p>Projeto acadêmico de gerenciamento de tarefas, útil para praticar organização, documentação e execução da aplicação.</p>
+                  <a class="button button-light" href="https://github.com/italogc9/tasktracker-projeto" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+                </div>
+                <img src="assets/tasktracker.svg" width="650" height="400" alt="Ilustração de quadro de tarefas com colunas de andamento e cartões">
+              </article>
+              <article class="slide" id="slide-3" aria-label="Slide 3 de 3" hidden>
+                <div class="slide-info"><span class="chip chip-light">03 / EVOLUÇÃO DO DESIGN</span>
+                  <h3>Portfólio acessível</h3>
+                  <p>A evolução deste próprio site, com pesquisa de projetos, formulário, modo escuro, melhor contraste e adaptação ao celular.</p>
+                  <a class="button button-light" href="#acessibilidade">Explorar recursos <span aria-hidden="true">↗</span></a>
+                </div>
+                <img src="assets/interface.svg" width="650" height="400" alt="Ilustração de componentes visuais de um site com dois temas de cores e elementos de acessibilidade">
+              </article>
+            </div>
+            <div class="carousel-controls">
+              <div class="carousel-pagination" aria-label="Selecionar destaque">
+                <button class="carousel-dot is-active" type="button" data-slide="0" aria-label="Mostrar destaque 1" aria-current="true"></button>
+                <button class="carousel-dot" type="button" data-slide="1" aria-label="Mostrar destaque 2"></button>
+                <button class="carousel-dot" type="button" data-slide="2" aria-label="Mostrar destaque 3"></button>
+              </div>
+              <div class="carousel-arrows">
+                <button class="icon-button" type="button" id="prevSlide" aria-label="Destaque anterior">←</button>
+                <button class="icon-button" type="button" id="nextSlide" aria-label="Próximo destaque">→</button>
+              </div>
+            </div>
+          </div>
         </div>
+      </section>
+      <section id="projetos" class="section-wrap projects-section" aria-labelledby="projetos-title">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="section-kicker">PORTFÓLIO</span>
+              <h2 id="projetos-title">Explore por tema ou pesquise</h2>
+            </div>
+            <p>Os filtros e a pesquisa funcionam em conjunto e atualizam os cartões sem recarregar a página.</p>
+          </div>
+          <div class="filter-toolbar">
+            <div class="tabs" role="tablist" aria-label="Categorias de projetos">
+              <button id="tab-todos" class="tab is-active" role="tab" aria-selected="true" aria-controls="painel-projetos" tabindex="0" data-category="todos">Todos</button>
+              <button id="tab-academicos" class="tab" role="tab" aria-selected="false" aria-controls="painel-projetos" tabindex="-1" data-category="academicos">Acadêmicos</button>
+              <button id="tab-interfaces" class="tab" role="tab" aria-selected="false" aria-controls="painel-projetos" tabindex="-1" data-category="interfaces">Interfaces</button>
+            </div>
+            <div class="search-wrap">
+              <label for="projectSearch">Pesquisar projeto</label>
+              <div class="search-input-wrap"><span aria-hidden="true">⌕</span>
+                <input id="projectSearch" type="search" placeholder="Ex.: HTML, tarefas, acessibilidade" autocomplete="off">
+              </div>
+            </div>
+          </div>
+          <div id="painel-projetos" role="tabpanel" aria-labelledby="tab-todos" tabindex="0">
+            <p class="result-count" id="projectCount" role="status" aria-live="polite">4 projetos encontrados.</p>
+            <div class="projects-grid" id="projectsGrid">
+              <article class="project-card" data-category="academicos" data-search="study hub tecnologia estudo ia portfolio github portfoliohub">
+                <img src="assets/studyhub.svg" width="650" height="400" loading="lazy" alt="Prévia ilustrativa do projeto Study Hub com cartões de anotações">
+                <div class="project-card-body">
+                  <div class="card-topline"><span class="card-tag">Acadêmico</span><span class="card-index">01</span>
+                  </div>
+                  <h3>Meu Study Hub TI</h3>
+                  <p>Página para organizar conteúdos e explorar recursos digitais no contexto dos estudos.</p>
+                  <div class="tech-stack"><span>HTML</span><span>CSS</span><span>GitHub Pages</span>
+                  </div>
+                  <a class="card-link" href="https://italogc9.github.io/Meu_study_hub_TI/" target="_blank" rel="noopener noreferrer">Abrir projeto <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="project-card" data-category="academicos" data-search="tasktracker tarefas organizacao docker github terminal app">
+                <img src="assets/tasktracker.svg" width="650" height="400" loading="lazy" alt="Prévia ilustrativa do TaskTracker representando tarefas organizadas">
+                <div class="project-card-body">
+                  <div class="card-topline"><span class="card-tag">Acadêmico</span><span class="card-index">02</span>
+                  </div>
+                  <h3>TaskTracker</h3>
+                  <p>Aplicação de estudo para acompanhar tarefas e exercitar boas práticas de documentação.</p>
+                  <div class="tech-stack"><span>Aplicação</span><span>Docker</span><span>README</span>
+                  </div>
+                  <a class="card-link" href="https://github.com/italogc9/tasktracker-projeto" target="_blank" rel="noopener noreferrer">Ver código <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="project-card" data-category="interfaces" data-search="html css javascript interface responsivo portfolio design componentes">
+                <img src="assets/interface.svg" width="650" height="400" loading="lazy" alt="Prévia ilustrativa de interface com componentes e paleta de cores">
+                <div class="project-card-body">
+                  <div class="card-topline"><span class="card-tag">Interface</span><span class="card-index">03</span>
+                  </div>
+                  <h3>Portfólio interativo</h3>
+                  <p>Reconstrução progressiva deste site com navegação, pesquisa, modos visuais e carrossel.</p>
+                  <div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                  </div>
+                  <a class="card-link" href="#processo">Ver processo <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="project-card" data-category="interfaces" data-search="acessibilidade wcag contraste modo escuro fontes grandes teclado ui ux">
+                <img src="assets/accessibility.svg" width="650" height="400" loading="lazy" alt="Prévia ilustrativa de controles de contraste, tamanho de fonte e tema claro e escuro">
+                <div class="project-card-body">
+                  <div class="card-topline"><span class="card-tag">Interface</span><span class="card-index">04</span>
+                  </div>
+                  <h3>Laboratório de acessibilidade</h3>
+                  <p>Área de demonstração de contraste, preferências visuais e leitura mais confortável.</p>
+                  <div class="tech-stack"><span>WCAG 2.2</span><span>UX</span><span>A11y</span>
+                  </div>
+                  <a class="card-link" href="#acessibilidade">Testar recursos <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            </div>
+            <div class="empty-state" id="emptyProjects" hidden><strong>Nenhum projeto encontrado.</strong>
+              <p>Experimente outro termo ou volte à categoria “Todos”.</p>
+              <button class="button button-secondary" type="button" id="clearFilters">Limpar filtros</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="processo" class="section-wrap process-section" aria-labelledby="process-title">
+        <div class="container process-layout">
+          <div class="process-intro"><span class="section-kicker">PROCESSO DE CONSTRUÇÃO</span>
+            <h2 id="process-title">Da primeira linha ao projeto final</h2>
+            <p>Este portfólio nasceu como uma página simples com cabeçalho, texto e cartões. A versão atual preserva essa estrutura e acrescenta interatividade e acessibilidade.</p>
+            <a class="inline-action" href="#contato">Enviar uma sugestão <span aria-hidden="true">↗</span></a>
+          </div>
+          <ol class="timeline">
+            <li><span class="timeline-no">01</span>
+              <div>
+                <h3>Base semântica</h3>
+                <p>Estrutura com <code>header</code>, <code>main</code>, <code>section</code>, <code>article</code> e <code>footer</code>.</p>
+              </div>
+            </li>
+            <li><span class="timeline-no">02</span>
+              <div>
+                <h3>Identidade visual</h3>
+                <p>Paleta azul, superfícies claras, tipografia legível e cartões consistentes.</p>
+              </div>
+            </li>
+            <li><span class="timeline-no">03</span>
+              <div>
+                <h3>Interações com JavaScript</h3>
+                <p>Pesquisa, filtros, carrossel e validação demonstrativa de formulários.</p>
+              </div>
+            </li>
+            <li><span class="timeline-no">04</span>
+              <div>
+                <h3>Inclusão e responsividade</h3>
+                <p>Modo escuro, ajuste de fontes, alto contraste, navegação por teclado e layout móvel.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section id="acessibilidade" class="section-wrap accessibility-section" aria-labelledby="accessibility-title">
+        <div class="container accessibility-layout">
+          <div class="accessibility-copy"><span class="section-kicker">PERSONALIZAÇÃO</span>
+            <h2 id="accessibility-title">Uma interface que se adapta a você</h2>
+            <p>Experimente diferentes modos de leitura. As preferências ficam salvas somente neste navegador, neste dispositivo.</p>
+            <p class="accessibility-note">Os recursos ajudam a melhorar a experiência, mas não substituem uma auditoria completa de acessibilidade.</p>
+          </div>
+          <div class="accessibility-panel" role="group" aria-label="Configurações visuais">
+            <div class="setting-row">
+              <div><strong>Tema da página</strong><small>Alterne entre claro e escuro</small>
+              </div>
+              <div class="segmented-buttons" role="group" aria-label="Tema de cores">
+                <button type="button" id="themeLight" aria-pressed="true">☼ Claro</button>
+                <button type="button" id="themeDark" aria-pressed="false">☾ Escuro</button>
+              </div>
+            </div>
+            <div class="setting-row">
+              <div><strong>Tamanho da fonte</strong><small>Amplie ou reduza o texto</small>
+              </div>
+              <div class="font-controls">
+                <button type="button" id="fontDecrease" aria-label="Diminuir tamanho do texto">A−</button>
+                <output id="fontSizeOutput" aria-live="polite">100%</output>
+                <button type="button" id="fontIncrease" aria-label="Aumentar tamanho do texto">A+</button>
+              </div>
+            </div>
+            <div class="setting-row">
+              <div><strong id="contrastLabel">Contraste reforçado</strong><small>Bordas e destaques mais definidos</small>
+              </div>
+              <button class="toggle-button" type="button" id="contrastToggle" aria-labelledby="contrastLabel" aria-pressed="false">Desativado</button>
+            </div>
+            <button class="restore-button" type="button" id="resetPreferences">Restaurar preferências padrão ↺</button>
+          </div>
+        </div>
+      </section>
+      <section id="contato" class="section-wrap contact-section" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div class="contact-copy"><span class="section-kicker">VAMOS CONVERSAR</span>
+            <h2 id="contact-title">Uma boa ideia começa com uma conversa.</h2>
+            <p>Este formulário mostra como montar campos acessíveis e validar os dados em uma interface web.</p>
+            <div class="contact-disclaimer"><span aria-hidden="true">ⓘ</span>
+              <p><strong>Demonstração acadêmica.</strong> As mensagens são apenas validadas na tela e não são enviadas a nenhum servidor.</p>
+            </div>
+          </div>
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <div class="field">
+                <label for="contactName">Seu nome <span aria-hidden="true">*</span>
+                </label>
+                <input id="contactName" type="text" autocomplete="name" minlength="2" maxlength="80" placeholder="Como posso chamar você?" required>
+              </div>
+              <div class="field">
+                <label for="contactEmail">E-mail <span aria-hidden="true">*</span>
+                </label>
+                <input id="contactEmail" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="contactSubject">Assunto <span aria-hidden="true">*</span>
+              </label>
+              <select id="contactSubject" required>
+                <option value="">Escolha um assunto</option>
+                <option>Feedback sobre o site</option>
+                <option>Dúvida sobre um projeto</option>
+                <option>Sugestão de melhoria</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="contactMessage">Mensagem <span aria-hidden="true">*</span>
+              </label>
+              <textarea id="contactMessage" rows="5" minlength="10" maxlength="800" placeholder="Escreva sua mensagem (mínimo de 10 caracteres)." required></textarea>
+            </div>
+            <div class="form-footer"><span class="required-label">* Campos obrigatórios</span>
+              <button class="button button-primary" type="submit">Validar mensagem <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <p class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-layout">
+        <div><a class="brand brand-footer" href="index.html"><span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span><span>ítalo<span class="brand-dot">.</span><small>desenvolvimento web</small></span></a>
+          <p>Projeto final acadêmico · Desenvolvimento de Interfaces · CEUB</p>
+        </div>
+        <nav aria-label="Links do rodapé"><a href="#sobre">Início</a><a href="#projetos">Projetos</a><a href="#acessibilidade">Acessibilidade</a><a href="login.html">Login demonstrativo</a>
+        </nav>
       </div>
-    </section>
-
-    <section id="contato" class="section-wrap contact-section" aria-labelledby="contact-title">
-      <div class="container contact-layout"><div class="contact-copy"><span class="section-kicker">VAMOS CONVERSAR</span><h2 id="contact-title">Uma boa ideia começa com uma conversa.</h2><p>Este formulário mostra como montar campos acessíveis e validar os dados em uma interface web.</p><div class="contact-disclaimer"><span aria-hidden="true">ⓘ</span><p><strong>Demonstração acadêmica.</strong> As mensagens são apenas validadas na tela e não são enviadas a nenhum servidor.</p></div></div>
-        <form id="contactForm" class="contact-form">
-          <div class="form-row"><div class="field"><label for="contactName">Seu nome <span aria-hidden="true">*</span></label><input id="contactName" name="nome" type="text" autocomplete="name" minlength="2" maxlength="80" placeholder="Como posso chamar você?" required></div><div class="field"><label for="contactEmail">E-mail <span aria-hidden="true">*</span></label><input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required></div></div>
-          <div class="field"><label for="contactSubject">Assunto <span aria-hidden="true">*</span></label><select id="contactSubject" name="assunto" required><option value="">Escolha um assunto</option><option>Feedback sobre o site</option><option>Dúvida sobre um projeto</option><option>Sugestão de melhoria</option></select></div>
-          <div class="field"><label for="contactMessage">Mensagem <span aria-hidden="true">*</span></label><textarea id="contactMessage" name="mensagem" rows="5" minlength="10" maxlength="800" placeholder="Escreva sua mensagem (mínimo de 10 caracteres)." required></textarea></div>
-          <div class="form-footer"><span class="required-label">* Campos obrigatórios</span><button class="button button-primary" type="submit">Validar mensagem <span aria-hidden="true">→</span></button></div><p class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
-        </form>
+      <div class="container footer-bottom"><span>© <span id="currentYear">2026</span> Ítalo Abreu · Estudo e prática de interfaces.</span><span>Construído com HTML, CSS e JavaScript.</span>
       </div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-layout"><div><a class="brand brand-footer" href="index.html"><span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span><span>ítalo<span class="brand-dot">.</span><small>desenvolvimento web</small></span></a><p>Projeto final acadêmico · Desenvolvimento de Interfaces · CEUB</p></div><nav aria-label="Links do rodapé"><a href="#sobre">Início</a><a href="#projetos">Projetos</a><a href="#acessibilidade">Acessibilidade</a><a href="login.html">Login demonstrativo</a></nav></div><div class="container footer-bottom"><span>© <span id="currentYear">2026</span> Ítalo Abreu · Estudo e prática de interfaces.</span><span>Construído com HTML, CSS e JavaScript.</span></div></footer>
-</body>
+    </footer>
+  </body>
 </html>

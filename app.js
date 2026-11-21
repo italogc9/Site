@@ -108,6 +108,17 @@
     searchInput?.focus();
   });
 
+  // Depois de uma edição, a última confirmação deixa de valer.
+  function clearFeedbackOnEdit(formId, feedbackId) {
+    byId(formId)?.addEventListener('input', () => {
+      const feedback = byId(feedbackId);
+      feedback.textContent = '';
+      delete feedback.dataset.kind;
+    });
+  }
+  clearFeedbackOnEdit('contactForm', 'contactFeedback');
+  clearFeedbackOnEdit('loginForm', 'loginFeedback');
+
   byId('contactForm')?.addEventListener('submit', (event) => {
     event.preventDefault();
     const form = event.currentTarget;
