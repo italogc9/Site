@@ -1,21 +1,15 @@
-# Histórico de versões — Portfólio
+# Histórico do portfólio
 
-A continuidade foi estabelecida a partir do **site demonstrativo entregue na atividade anterior**. As quatro versões anteriores foram recuperadas e mantidas como arquivos independentes, além de serem representadas nos registros visuais:
+Os quatro arquivos de `versoes/` preservam os protótipos da atividade anterior. O histórico Git acompanha a preparação da versão final e está identificado como trabalho com assistência de IA. A cópia para uso em casa mantém os commits do pacote de 19 de novembro.
 
-- **Etapa 1 (`versoes/etapa_1.html`):** estrutura HTML sem estilo aplicado.
-- **Etapa 2 (`versoes/etapa_2.html`):** cores, fonte e espaçamento.
-- **Etapa 3 (`versoes/etapa_3.html`):** cartões, Flexbox e Grid.
-- **Etapa 4 (`versoes/etapa_4.html`):** responsividade e refinamentos.
-- **Projeto final (`index.html`, `login.html`, `styles.css`, `app.js`):** reconstrução com seções ampliadas, interações, imagens e acessibilidade.
+| Identificador | Alteração registrada |
+| --- | --- |
+| `a8dcaaf` | Estrutura inicial da página em HTML |
+| `13f109b` | Organização do layout com Grid e Flexbox |
+| `536e2c5` | Adaptações para telas menores |
+| `7cf63f2` | Interface final com JavaScript e preferências de acessibilidade |
+| `696a52e` | Documentação, testes, protótipos e capturas |
+| `988a35b` | Foco, bordas dos campos, controles do carrossel e feedback de validação |
+| Revisão de documentação | Atualização do README, dos cálculos de contraste e das instruções para trabalhar no PC |
 
-As capturas `prints/09-versao-antiga-1.png` a `prints/09-versao-antiga-4.png` correspondem às quatro versões preservadas. As imagens `prints/01-home-desktop.png` a `prints/08-home-mobile.png` mostram a versão final em diferentes estados e dispositivos.
-
-## Como registrar novas versões reais no GitHub
-
-1. Salve os arquivos após cada alteração relevante.
-2. Execute `git add .`.
-3. Crie um commit descritivo com `git commit -m "Descrição da alteração"`.
-4. Use `git log --oneline` para conferir a sequência.
-5. Após configurar seu repositório remoto, faça `git push`.
-
-**Situação:** o material foi preparado localmente. Não há URL pública verificada do projeto final, nem histórico remoto do GitHub; não se deve inventar uma publicação ou uma lista de commits que não ocorreu.
+Para consultar as diferenças, use **History** no GitHub Desktop ou execute `git log --oneline --reverse` na pasta do site. Cada identificador corresponde a uma versão local real. A mesma sequência pode ser publicada no GitHub a partir desta pasta.
